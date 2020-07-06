@@ -16,6 +16,9 @@ or
 > /name <name> - Set a name (optional, doesn't have to be unique)
 < /name/ok
 
+< /expand <code> - 'Expand' an expression into canonical mininotation, ref https://github.com/tidalcycles/Tidal/issues/633
+> /expand/ok <expanded code>
+
 > /port <number> - port listening to replies, if not the sending port
 < /port/ok
 
