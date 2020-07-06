@@ -1,6 +1,6 @@
 Welcome to the tidal-listener wiki!
 
-This is a work-in-progress and is not yet implemented.
+This is a work-in-progress and the below is not yet implemented.
 
 Basic protocol ideas (`>`, incoming message `<`, outgoing message)
 
