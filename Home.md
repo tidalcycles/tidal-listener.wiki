@@ -2,7 +2,7 @@ Welcome to the tidal-listener wiki!
 
 This is a work-in-progress and is not yet implemented.
 
-Basic protocol ideas:
+Basic protocol ideas (`>`, incoming message `<`, outgoing message)
 
 ```
 Run code, get ok or errors back
@@ -22,3 +22,5 @@ or
 > /highlights/off
 < /highlights/off ok
 ```
+
+We probably need a way to add an identifier to incoming commands that gets added to outgoing commands, to help clients match up replies.
