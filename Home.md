@@ -11,7 +11,7 @@ Basic protocol ideas (`>`, incoming message `<`, outgoing message)
 > /code <id> <source> - run code, get ok or errors back
 < /code/ok
 or
-< /code/error <location> <error message>
+< /code/error <id> <error message>
 
 > /name <name> - Set a name (optional, doesn't have to be unique)
 < /name/ok
