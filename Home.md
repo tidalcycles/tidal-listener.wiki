@@ -7,31 +7,47 @@ Basic protocol ideas (`>`, incoming message `<`, outgoing message)
 ```
 > /ping
 < /pong
-
-> /code <id> <source> - run code, get ok or errors back
+```
+run code, get ok or errors back
+```
+> /code <id> <source>
 < /code/ok
+```
 or
+```
 < /code/error <id> <error message>
-
-> /name <name> - Set a name (optional, doesn't have to be unique)
+```
+Set a name (optional, doesn't have to be unique)
+```
+> /name <name>
 < /name/ok
-
-< /expand <code> - 'Expand' an expression into canonical mininotation, ref https://github.com/tidalcycles/Tidal/issues/633
+```
+'Expand' an expression into canonical mininotation, ref https://github.com/tidalcycles/Tidal/issues/633
+```
+< /expand <code> 
 > /expand/ok <expanded code>
-
-> /port <number> - port listening to replies, if not the sending port
+```
+Set port listening to replies (if not the sending port)
+```
+> /port <number>
 < /port/ok
-
-> /highlights/on - get stream of active code spans+durations back
+```
+Set highlights on, get stream of active code spans+durations back (or set it off again)
+```
+> /highlights/on
 < /highlights/on ok
 > /highlights/off
 < /highlights/off ok
 < /code/highlight <id> <row> <col> <row> <col>
-
-> /cps - get cps
+```
+get current cps
+```
+> /cps
 < /cps <number>
-
-> /cps/set <number> - set cps
+```
+set cps
+```
+> /cps/set <number> 
 < /cps/set ok
 < /cps <number> - sent to all clients ?
 ```
