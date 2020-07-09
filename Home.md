@@ -52,4 +52,10 @@ set cps
 < /cps <number> - sent to all clients ?
 ```
 
+Show which patterns are playing/currently active: 
+```
+> /nowplaying/ <d1?> 
+< /nowplaying/ true/false -- add highlighting to variables currently active? 
+```
+
 We probably need a way to add an identifier to incoming commands that gets added to outgoing commands, to help clients match up replies.
