@@ -58,4 +58,11 @@ Show which patterns are playing/currently active:
 < /nowplaying/ true/false -- add highlighting to variables currently active? 
 ```
 
+
+Show length of sample -- from https://club.tidalcycles.org/t/ticking-sound-on-splice-and-cps-question/3033
+```
+> /samplelength/ "bev"
+< /samplelength/ 16 
+```
+
 We probably need a way to add an identifier to incoming commands that gets added to outgoing commands, to help clients match up replies.
