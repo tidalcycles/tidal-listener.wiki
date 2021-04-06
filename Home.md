@@ -59,6 +59,15 @@ Show which patterns are playing/currently active:
 ```
 
 
+Show events using queryArc -- from https://github.com/tidalcycles/tidal-listener/issues/1
+```
+> queryArc "some pattern" arcsize
+< [((1,1),(2,1)),((1,1),(2,1))|"a",[((1,1),(2,1)),((3,1),(4,1))]0-(½>1)|"b"]
+OR 
+> getEvents 4 8 (s "bd ~ cp/4")
+```
+
+
 Show length of sample -- from https://club.tidalcycles.org/t/ticking-sound-on-splice-and-cps-question/3033
 ```
 > /samplelength/ "bev"
