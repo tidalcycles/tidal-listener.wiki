@@ -38,7 +38,7 @@ Set highlights on, get stream of active code spans+durations back (or set it off
 < /highlights/on ok
 > /highlights/off
 < /highlights/off ok
-< /code/highlight <duration> <cycle position> <row> <col> <row> <col>
+< /code/highlight <pattern id> <duration> <cycle position> <row> <col> <row> <col>
 ```
 get current cps
 ```
